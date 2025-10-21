@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Simon Platz 👋
 
-<!--
-**simonplatz/simonplatz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&link=https://www.linkedin.com/in/simon-platz-8840b8184/" />
 
-Here are some ideas to get you started:
+## 👨‍🎓 About Me
+I hold a master’s degree in Software Engineering and I’m passionate about building full stack applications. My focus is on writing minimalist, clean code and exploring different architectural designs for scalable, maintainable solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Technologies
+- **Languages:** Java, C#, JavaScript
+- **Approach:** Minimalist code, Clean code, Modern architectural patterns
+
+## 📦 Featured Project
+**Compassion App**  
+My master’s thesis project, designed to foster compassion and well-being. *(Ask me about it or check the repo if available!)*
+
+## 🏸 Beyond Tech
+When I’m not coding, you’ll find me training and playing badminton or pursuing personal growth.
+
+## 🌐 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/simon-platz-8840b8184/)
+
+---
+
+> “Simplicity is the soul of efficiency.” – Austin Freeman
+
+Feel free to reach out for collaboration or a friendly chat!
